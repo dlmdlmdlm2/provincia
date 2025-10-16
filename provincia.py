@@ -1,0 +1,23 @@
+# Elecciones Generales 2026 — Datos Junín
+
+- Región: Junín :contentReference[oaicite:0]{index=0}  
+- Electores habilitados: **1 068 629 personas** :contentReference[oaicite:1]{index=1}  
+  - Mujeres: 544 011 :contentReference[oaicite:2]{index=2}  
+  - Hombres: 524 618 :contentReference[oaicite:3]{index=3}  
+- Grupos de edad principales:  
+  - 30-59 años: ~551 126 :contentReference[oaicite:4]{index=4}  
+  - 18-29 años: ~321 937 :contentReference[oaicite:5]{index=5}  
+  - ≥ 60 años: ~195 566 :contentReference[oaicite:6]{index=6}  
+- Principales provincias con más electores dentro de Junín:  
+  - Huancayo: ~469 269 electores :contentReference[oaicite:7]{index=7}  
+  - Satipo: ~154 415 :contentReference[oaicite:8]{index=8}  
+  - Chanchamayo: ~138 738 :contentReference[oaicite:9]{index=9}  
+  - Tarma: ~76 373 :contentReference[oaicite:10]{index=10}  
+  - Jauja: ~74 153 :contentReference[oaicite:11]{index=11}  
+- Cargos a elegir por Junín en elecciones generales 2026:  
+  - 1 Senador :contentReference[oaicite:12]{index=12}  
+  - 5 Diputados :contentReference[oaicite:13]{index=13}  
+- Problemas identificados:  
+  - ~72,703 electores en Junín deben renovar su DNI antes del *14 de octubre de 2025* para estar habilitados en el padrón electoral. :contentReference[oaicite:14]{index=14}  
+  - Hay ~3,978 electores que aún usan DNI “amarillo” (de menor de edad) con fotografía antigua, lo que puede generar confusión y problemas al momento de votar. :contentReference[oaicite:15]{index=15}  
+- Fecha estimada de la elección general: **12 de abril de 2026** :contentReference[oaicite:16]{index=16}  
